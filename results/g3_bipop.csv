@@ -1,0 +1,5 @@
+problem,qpso_laplace_med,single_cma_med,bipop_cma_med
+Rastrigin,8.530806e+00,1.293446e+01,1.145183e+01
+Schwefel,8.988274e+02,1.204960e+03,1.036396e+03
+Griewank,1.178456e-01,8.626662e-03,3.481962e-03
+Ackley,6.792892e-06,2.449818e-11,1.989742e-11

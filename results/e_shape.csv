@@ -1,0 +1,6 @@
+schedule,mean_best,vs_const_benefit,vs_const_p,vs_const_d
+const,25.200,+0.000,1.00e+00,+0.000
+sqrt_pq_QEA,45.100,+19.900,1.86e-09,+0.969
+pq_quadratic,49.633,+24.433,1.86e-09,+0.989
+pq_quarter,33.233,+8.033,5.51e-06,+0.681
+tent_min,45.333,+20.133,1.86e-09,+0.973
